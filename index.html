@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="main.js" defer></script>
+		<link rel="stylesheet" href="index.css" />
+		<link rel="stylesheet" href="style/reset.css" />
+		<title>yourMeal</title>
+	</head>
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header_top">
+					<a href="#!">
+						<img src="assets/svg/logo.svg" alt="Логотип" />
+					</a>
+				</div>
+				<div class="header_hero">
+					<div class="hero_burger">
+						<img class="hero_burger-img" src="assets/svg/hero-burger.svg" alt="Вкусный и сочный бургер" />
+						<span class="hero_burger-img-span"
+							><svg width="210" height="25" viewBox="0 0 210 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M104.812 24.4759C46.9256 24.4759 0 18.9965 0 12.238C0 5.47948 46.9256 1.90735e-06 104.812 1.90735e-06C162.695 1.90735e-06 209.622 5.47948 209.622 12.238C209.622 18.9965 162.695 24.4759 104.812 24.4759Z" fill="#F2A40C" /></svg
+						></span>
+					</div>
+
+					<div class="hero_text">
+						<h1 class="hero_title">
+							<span>Только самые</span>
+							<span>сочные бургеры!</span>
+						</h1>
+						<p class="hero_delivery">Бесплатная доставка от <span>599₽</span></p>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main class="main">
+			<div class="container">
+				<nav class="categories">
+					<ul class="categories_list">
+						<li class="categories_item">
+							<button type="button" id="burger" aria-pressed="true">
+								<img src="assets/svg/burger.svg" alt="" />
+								<span>Бургеры</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="zakuski" aria-pressed="false">
+								<img src="assets/svg/zakuski.svg" alt="" />
+								<span>Закуски</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="hot-dog" aria-pressed="false">
+								<img src="assets/svg/hot-dog.svg" alt="" />
+								<span>Хот-доги</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="combo" aria-pressed="false">
+								<img src="assets/svg/combo.svg" alt="" />
+								<span>Комбо</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="shaurma" aria-pressed="false">
+								<img src="assets/svg/shaurma.svg" alt="" />
+								<span>Шаурма</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="pizza" aria-pressed="false">
+								<img src="assets/svg/pizza.svg" alt="" />
+								<span>Пицца</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="vok" aria-pressed="true">
+								<img src="assets/svg/vok.svg" alt="" />
+								<span>Вок</span>
+							</button>
+						</li>
+						<li class="categories_item">
+							<button type="button" id="desert" aria-pressed="true">
+								<img src="assets/svg/desert.svg" alt="" />
+								<span>Десерты</span>
+							</button>
+						</li>
+					</ul>
+				</nav>
+				<div class="menu">
+					<aside class="cart">
+						<div class="cart_top">
+							<h2 class="cart_title">Корзина</h2>
+							<span class="cart_total-count">4</span>
+						</div>
+						<div class="cart_main">
+							<div class="cart_main-product">
+								<img src="assets/img/cart-item1.png" alt="Супер сырный" class="cart_item-img" />
+								<div class="cart_item-info">
+									<h4 class="cart_item-title">Супер сырный</h4>
+									<p class="cart_item-kg">512г</p>
+									<p class="cart_item-price">550₽</p>
+								</div>
+								<div class="cart_item-btns">
+									<button class="cart_btn-minus" aria-label="уменьшить количество">-</button>
+									<span class="cart_item-count">1</span>
+									<button class="cart_btn-plus" aria-label="увеличить количество">+</button>
+								</div>
+							</div>
+							<div class="cart_main-product">
+								<img src="assets/img/cart-item2.png" alt="Картошка фри" class="cart_item-img" />
+								<div class="cart_item-info">
+									<h4 class="cart_item-title">Картошка фри</h4>
+									<p class="cart_item-kg">180г</p>
+									<p class="cart_item-price">245₽</p>
+								</div>
+								<div class="cart_item-btns">
+									<button class="cart_btn-minus" aria-label="уменьшить количество">-</button>
+									<span class="cart_item-count">2</span>
+									<button class="cart_btn-plus" aria-label="увеличить количество">+</button>
+								</div>
+							</div>
+							<div class="cart_main-product">
+								<img src="assets/img/cart-item3.png" alt="Жгучий хот-дог" class="cart_item-img" />
+								<div class="cart_item-info">
+									<h4 class="cart_item-title">Жгучий хот-дог</h4>
+									<p class="cart_item-kg">245г</p>
+									<p class="cart_item-price">239₽</p>
+								</div>
+								<div class="cart_item-btns">
+									<button class="cart_btn-minus" aria-label="уменьшить количество">-</button>
+									<span class="cart_item-count">1</span>
+									<button class="cart_btn-plus" aria-label="увеличить количество">+</button>
+								</div>
+							</div>
+						</div>
+						<div class="cart_price">
+							<h3 class="cart_price-title">Итого</h3>
+							<span class="cart_price-count">1279₽</span>
+						</div>
+						<button class="cart_order-btn">Оформить заказ</button>
+						<button class="cart_delivery-btn">
+							<img src="assets/img/delivery-btn.svg" alt="Бесплатная доставка" class="cart_delivery-img" />
+							Бесплатная доставка
+						</button>
+					</aside>
+					<section class="products">
+						<h2 class="products__title">Бургеры</h2>
+						<div class="products__grid">
+							<div class="products_item">
+								<img src="assets/img/product1.png" alt="Мясная бомба" class="product_img" />
+								<h3 class="price">689₽</h3>
+								<p class="product_descr">Мясная бомба</p>
+								<span class="product_kg">520г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+							<div class="products_item">
+								<img src="assets/img/product2.png" alt="Супер сырный" class="product_img" />
+								<h3 class="price">550₽</h3>
+								<p class="product_descr">Супер сырный</p>
+								<span class="product_kg">512г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+							<div class="products_item">
+								<img src="assets/img/product3.png" alt="Сытный" class="product_img" />
+								<h3 class="price">639₽</h3>
+								<p class="product_descr">Сытный</p>
+								<span class="product_kg">580г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+							<div class="products_item">
+								<img src="assets/img/product4.png" alt="Тяжелый удар" class="product_img" />
+								<h3 class="price">480₽</h3>
+								<p class="product_descr">Тяжелый удар</p>
+								<span class="product_kg">470г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+							<div class="products_item">
+								<img src="assets/img/product5.png" alt="Вечная классика" class="product_img" />
+								<h3 class="price">450₽</h3>
+								<p class="product_descr">Вечная классика</p>
+								<span class="product_kg">450г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+							<div class="products_item">
+								<img src="assets/img/product6.png" alt="Итальянский" class="product_img" />
+								<h3 class="price">560₽</h3>
+								<p class="product_descr">Итальянский</p>
+								<span class="product_kg">510г</span>
+								<button class="btn product_btn-add">Добавить</button>
+							</div>
+						</div>
+					</section>
+				</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div class="container footer_flex">
+				<a href="index.html" class="logo">
+					<img src="assets/img/fotter-logo.svg" alt="Логотип" />
+				</a>
+				<a href="tel:+998901897983" class="phone">
+					<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path
+							d="M17.01 12.38C15.78 12.38 14.59 12.18 13.48 11.82C13.13 11.7 12.74 11.79 12.47 12.06L10.9 14.03C8.07 12.68 5.42 10.13 4.01 7.2L5.96 5.54C6.23 5.26 6.31 4.87 6.2 4.52C5.83 3.41 5.64 2.22 5.64 0.99C5.64 0.45 5.19 0 4.65 0H1.19C0.65 0 0 0.24 0 0.99C0 10.28 7.73 18 17.01 18C17.72 18 18 17.37 18 16.82V13.37C18 12.83 17.55 12.38 17.01 12.38Z"
+							fill="currentColor" />
+					</svg>
+
+					+7(930)833-38-11</a
+				>
+				<div class="social_links">
+					<a href="https://vk.ru/al_im.php" class="social_links-vk" target="_blank">
+						<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M18 0C8.05875 0 0 8.05875 0 18C0 27.9412 8.05875 36 18 36C27.9412 36 36 27.9412 36 18C36 8.05875 27.9412 0 18 0ZM24.9225 20.3081C24.9225 20.3081 26.5144 21.8794 26.9062 22.6087C26.9175 22.6237 26.9231 22.6387 26.9269 22.6462C27.0862 22.9144 27.1237 23.1225 27.045 23.2781C26.9137 23.5369 26.4637 23.6644 26.31 23.6756H23.4975C23.3025 23.6756 22.8937 23.625 22.3987 23.2837C22.0181 23.0175 21.6431 22.5806 21.2775 22.155C20.7319 21.5212 20.2594 20.9738 19.7831 20.9738C19.7226 20.9736 19.6625 20.9831 19.605 21.0019C19.245 21.1181 18.7838 21.6319 18.7838 23.0006C18.7838 23.4281 18.4462 23.6737 18.2081 23.6737H16.92C16.4812 23.6737 14.1956 23.52 12.1706 21.3844C9.69187 18.7687 7.46062 13.5225 7.44187 13.4737C7.30125 13.1344 7.59187 12.9525 7.90875 12.9525H10.7494C11.1281 12.9525 11.2519 13.1831 11.3381 13.3875C11.4394 13.6256 11.8106 14.5725 12.42 15.6375C13.4081 17.3737 14.0138 18.0787 14.4994 18.0787C14.5904 18.0777 14.6799 18.0545 14.76 18.0112C15.3937 17.6587 15.2756 15.3994 15.2475 14.9306C15.2475 14.8425 15.2456 13.92 14.9212 13.4775C14.6887 13.1569 14.2931 13.035 14.0531 12.99C14.1503 12.856 14.2782 12.7473 14.4262 12.6731C14.8612 12.4556 15.645 12.4237 16.4231 12.4237H16.8563C17.7 12.435 17.9175 12.4894 18.2231 12.5662C18.8419 12.7144 18.855 13.1137 18.8006 14.4806C18.7838 14.8687 18.7669 15.3075 18.7669 15.825C18.7669 15.9375 18.7612 16.0575 18.7612 16.185C18.7425 16.8806 18.72 17.67 19.2112 17.9944C19.2753 18.0346 19.3494 18.056 19.425 18.0562C19.5956 18.0562 20.1094 18.0562 21.5006 15.6694C21.9297 14.9011 22.3025 14.1028 22.6162 13.2806C22.6444 13.2319 22.7269 13.0819 22.8244 13.0237C22.8963 12.9871 22.9761 12.9684 23.0569 12.9694H26.3962C26.76 12.9694 27.0094 13.0237 27.0562 13.1644C27.1387 13.3875 27.0412 14.0681 25.5169 16.1325L24.8362 17.0306C23.4544 18.8419 23.4544 18.9338 24.9225 20.3081V20.3081Z"
+								fill="currentColor" />
+						</svg>
+					</a>
+					<a href="https://t.me/xPyc9x" class="social_links-tg" target="_blank">
+						<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M36 18C36 22.7739 34.1036 27.3523 30.7279 30.7279C27.3523 34.1036 22.7739 36 18 36C13.2261 36 8.64773 34.1036 5.27208 30.7279C1.89642 27.3523 0 22.7739 0 18C0 13.2261 1.89642 8.64773 5.27208 5.27208C8.64773 1.89642 13.2261 0 18 0C22.7739 0 27.3523 1.89642 30.7279 5.27208C34.1036 8.64773 36 13.2261 36 18V18ZM18.6458 13.2885C16.8952 14.0175 13.3942 15.525 8.14725 17.811C7.29675 18.1485 6.849 18.4815 6.8085 18.8055C6.741 19.3522 7.42725 19.5683 8.361 19.863L8.75475 19.9868C9.67275 20.286 10.9102 20.6348 11.5515 20.6483C12.1365 20.6618 12.7867 20.4233 13.5045 19.9283C18.4072 16.6185 20.9385 14.9467 21.096 14.9107C21.2085 14.8837 21.366 14.8523 21.4695 14.9468C21.5752 15.039 21.564 15.2168 21.5528 15.264C21.4853 15.5542 18.792 18.0562 17.3993 19.3522C16.965 19.7572 16.6567 20.043 16.5938 20.1082C16.455 20.25 16.314 20.3895 16.1707 20.5268C15.3157 21.3503 14.6768 21.9668 16.2045 22.9748C16.9403 23.4608 17.5298 23.859 18.117 24.2595C18.756 24.696 19.395 25.1303 20.223 25.6748C20.4322 25.8098 20.6348 25.956 20.8305 26.0955C21.5753 26.6265 22.248 27.1035 23.0737 27.027C23.5553 26.982 24.0525 26.532 24.3045 25.182C24.9007 21.9938 26.073 15.0885 26.343 12.2423C26.3595 12.0056 26.3497 11.7679 26.3137 11.5335C26.2926 11.3443 26.201 11.17 26.0573 11.0452C25.8525 10.9039 25.6085 10.8307 25.3597 10.836C24.6847 10.8472 23.643 11.2095 18.6458 13.2885V13.2885Z"
+								fill="currentColor" />
+						</svg>
+					</a>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
