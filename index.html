@@ -6,6 +6,7 @@
 		<script src="main.js" defer></script>
 		<link rel="stylesheet" href="index.css" />
 		<link rel="stylesheet" href="style/reset.css" />
+		<link rel="stylesheet" href="style/modal.css" />
 		<title>yourMeal</title>
 	</head>
 	<body>
@@ -228,5 +229,38 @@
 				</div>
 			</div>
 		</footer>
+
+		<!--  modal  -->
+		<div class="modal">
+			<div class="modal_box" aria-modal="true" role="dialog" data-modal-target="">
+				<button class="modal_close js-modal-close" aria-label="Закрыть модальное окно">x</button>
+				<h2 class="modal_title">Мясная бомба</h2>
+				<div class="modal_content">
+					<img src="assets/img/product1.png" alt="Бургер" class="modal_item-img" />
+					<div class="modal_item-info">
+						<p class="modal_item-text">Супер мясное наслаждение! Большая рубленая котлета из свежего говяжего мяса покорит вас своей сочностью, а хрустящие листья салата добавят свежести.</p>
+						<ul class="modal_item-list">
+							<li class="modal_list-item">Пшеничная булочка</li>
+							<li class="modal_list-item">Котлета из говядины</li>
+							<li class="modal_list-item">Красный лук</li>
+							<li class="modal_list-item">Листья салата</li>
+							<li class="modal_list-item">Соус горчичный</li>
+						</ul>
+						<div class="modal_item-kg"><span>520</span> г, ккал <span>430</span></div>
+					</div>
+				</div>
+				<div class="modal_bottom">
+					<button class="modal_btn">Добавить</button>
+					<div class="modal_counts-price">
+						<div class="modal_count">
+							<button class="modal_count-minus">-</button>
+							<span class="modal_count-item">1</span>
+							<button class="modal_count-plus">+</button>
+						</div>
+						<h2 class="modal_price">689₽</h2>
+					</div>
+				</div>
+			</div>
+		</div>
 	</body>
 </html>
